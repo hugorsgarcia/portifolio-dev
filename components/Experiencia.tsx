@@ -129,25 +129,74 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Systems Development Intern',
           instituicao: 'Energisa Group',
-          periodo: '2023 - Present',
+          periodo: 'January 2025 - December 2025',
           descricao:
-            'Worked on corporate systems development at one of the largest private energy companies in Brazil. Worked with technologies such as React, Node.js, Java and Spring Boot, developing robust and scalable solutions. Participated in REST API integration projects, Oracle SQL and MySQL database modeling, and collaborated in teams using agile methodologies.',
+            'Worked on corporate systems development at one of the largest private energy Groups in Brazil. Made small improvements to customer service channel systems developed mainly in PowerBuilder and .NET',
+        },
+        {
+          titulo: 'Computer Course Instructor',
+          instituicao: 'Instituto Mix de Profissões',
+          periodo: 'April 2024 - March 2025',
+          descricao:
+            '- Instructor of professional basic computer course: Word, Excel, PowerPoint and Windows - Responsible for managing and organizing the computer lab - Perform maintenance on operating systems, hardware, software on computers and the local network throughout the company. - Attend to system security, detecting and eliminating viruses, malware, etc.',
+        },
+        {
+          titulo: 'Scholarship Holder in Monitoring Program',
+          instituicao: 'CEFET-MG Campus Leopoldina',
+          periodo: 'March 2023 - December 2023',
+          descricao:
+            'Worked as a scholarship monitor at CEFET-MG in the Computer Engineering course in the Object-Oriented Programming discipline, assisting students in understanding the content taught in class, clarifying doubts and promoting practical activities. During my time as a monitor, I was able to help more than 80% of students improve their grades in the discipline, in addition to developing my communication skills.',
+        },
+        {
+          titulo: 'Technology Coordinator',
+          instituicao: 'Crea Jr-MG Leopoldina',
+          periodo: 'March 2023 - December 2024',
+          descricao:
+            'Worked as technology coordinator of the Crea-Junior nucleus in Leopoldina at CEFET-MG, where I was responsible for leading the team, managing and planning nucleus projects. During my time as coordinator, I managed to increase the number of projects carried out by the nucleus by 25% and improved the efficiency of internal processes, resulting in a 20% cost reduction through the use of Kanban and control spreadsheets.',
+        },
+        {
+          titulo: 'IT Technician',
+          instituicao: 'Freelance',
+          periodo: 'January 2022 - April 2024',
+          descricao:
+            'Provided technical IT services to residential clients including hardware maintenance, software installation and configuration, virus removal and system optimization. During this period, I served over 50 clients, receiving positive feedback for the quality of service provided and agility in service.',
         },
       ],
       experienciasAcademicas: [
         {
           titulo: 'Bachelor of Computer Science',
-          instituicao: 'University',
-          periodo: '2020 - 2024',
+          instituicao: 'Universidade Estácio de Sá',
+          periodo: 'January 2024 - December 2025',
           descricao:
             'Complete Computer Science degree focused on software development, data structures, algorithms, software engineering and databases.',
         },
         {
           titulo: 'Technical Degree in Systems Development',
-          instituicao: 'Technical School',
-          periodo: '2018 - 2020',
+          instituicao: 'SENAI-MG',
+          periodo: 'September 2024 - March 2026',
           descricao:
-            'Technical training focused on web development, object-oriented programming, databases and software development methodologies.',
+            'Technical training focused on web development, functional programming, databases and software development methodologies.',
+        },
+        {
+          titulo: 'Bachelor of Computer Engineering',
+          instituicao: 'CEFET-MG Campus Leopoldina',
+          periodo: 'January 2022 - December 2023 (College Transfer)',
+          descricao:
+            'Higher education in Computer Engineering with emphasis on algorithms and data structures, algorithm analysis and complexity, object-oriented programming.',
+        },
+        {
+          titulo: 'Bachelor of Control and Automation Engineering',
+          instituicao: 'CEFET-MG Campus Leopoldina',
+          periodo: 'January 2016 - December 2021 (Course Change)',
+          descricao:
+            'Higher education in Control and Automation Engineering with emphasis on control systems, industrial automation, embedded systems and robotics.',
+        },
+        {
+          titulo: 'Technical Degree in Mechatronics',
+          instituicao: 'SENAI-MG',
+          periodo: 'August 2012 - December 2013',
+          descricao:
+            'Technical training in Mechatronics with emphasis on automation, electronics and industrial maintenance.',
         },
       ],
     },
