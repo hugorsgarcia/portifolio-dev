@@ -3,8 +3,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { BriefcaseMetal, GraduationCap } from 'phosphor-react';
-import { time } from 'console';
-import { Titillium_Web } from 'next/font/google';
 
 interface ExperienciaProps {
   idioma: 'pt' | 'en';

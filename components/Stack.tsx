@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import {FontAwesomeIcon} from '@fortawesome/react-fontawesome';
-import {faNode, faJava} from '@fortawesome/free-brands-svg-icons';
+import {faNode, faJava, faHtml5, faCss3, faJs} from '@fortawesome/free-brands-svg-icons';
 import Image from 'next/image';
 
 import { motion } from 'framer-motion';
@@ -40,10 +40,10 @@ const Stack = ({ idioma }: StackProps) => {
 
   const tecnologiasFrontend = [
     { nome: 'ReactJS', icon: Atom, cor: '#61DAFB', tipo: 'phosphor' },
-    { nome: 'HTML', icon: FileHtml, cor: '#E34F26', tipo: 'phosphor' },
-    { nome: 'CSS', icon: FileCss, cor: '#1572B6', tipo: 'phosphor' },
-    { nome: 'JavaScript', icon: FileJs, cor: '#F7DF1E', tipo: 'phosphor' },
-    { nome: 'TypeScript', icon: FileTs, cor: '#3178C6', tipo: 'phosphor' },
+    { nome: 'HTML', icon: faHtml5, cor: '#E34F26', tipo: 'fontawesome' },
+    { nome: 'CSS', icon: faCss3, cor: '#1572B6', tipo: 'fontawesome' },
+    { nome: 'JavaScript', icon: faJs, cor: '#F7DF1E', tipo: 'fontawesome' },
+    { nome: 'TypeScript', icon: FileTs, cor: '#007ACC', tipo: 'phosphor' },
   ];
 
   const tecnologiasBackend = [
@@ -64,7 +64,7 @@ const Stack = ({ idioma }: StackProps) => {
       filtro: false
     },
     { nome: 'Oracle SQL', icon: Database, cor: '#F80000', tipo: 'phosphor' },
-    { nome: 'MySQL', icon: Database, cor: '#4479A1', tipo: 'phosphor' },
+    { nome: 'MySQL', icon: Database, cor: '#007ACC', tipo: 'phosphor' },
     { nome: 'MongoDB', icon: Database, cor: '#47A248', tipo: 'phosphor' },
     { nome: 'Git', icon: GitBranch, cor: '#F05032', tipo: 'phosphor' },
   ];

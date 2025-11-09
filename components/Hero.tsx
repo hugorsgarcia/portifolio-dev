@@ -28,31 +28,31 @@ const Hero = ({ idioma }: HeroProps) => {
   const sociais = [
     {
       icon: LinkedinLogo,
-      link: 'https://linkedin.com/in/hugogarcia',
+      link: 'https://www.linkedin.com/in/hugorsgarcia',
       cor: '#0A66C2',
       label: 'LinkedIn',
     },
     {
       icon: GithubLogo,
-      link: 'https://github.com/hugogarcia',
+      link: 'https://github.com/hugorsgarcia',
       cor: '#333',
       label: 'GitHub',
     },
     {
       icon: InstagramLogo,
-      link: 'https://instagram.com/hugogarcia',
+      link: 'https://www.instagram.com/hugorsgarcia/',
       cor: '#E4405F',
       label: 'Instagram',
     },
     {
       icon: WhatsappLogo,
-      link: 'https://wa.me/5511999999999',
+      link: 'https://wa.me/5532999269379',
       cor: '#25D366',
       label: 'WhatsApp',
     },
     {
       icon: FilePdf,
-      link: 'https://drive.google.com/file/d/curriculo',
+      link: 'https://drive.google.com/file/d/1493quOg0LdZ3KzXvFZKIJBxegfkkuSj7/view?usp=sharing',
       cor: '#EA4335',
       label: 'Currículo',
     },
