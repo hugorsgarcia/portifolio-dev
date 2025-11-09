@@ -3,6 +3,8 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { BriefcaseMetal, GraduationCap } from 'phosphor-react';
+import { time } from 'console';
+import { Titillium_Web } from 'next/font/google';
 
 interface ExperienciaProps {
   idioma: 'pt' | 'en';
@@ -29,26 +31,94 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Estagiário em Desenvolvimento de Sistemas',
           instituicao: 'Grupo Energisa',
-          periodo: '2023 - Presente',
+          periodo: 'Janeiro 2025 - Dezembro 2025',
           descricao:
-            'Atuei no desenvolvimento de sistemas corporativos em uma das maiores empresas privadas do setor de energia elétrica do Brasil. Trabalhei com tecnologias como React, Node.js, Java e Spring Boot, desenvolvendo soluções robustas e escaláveis. Participei de projetos de integração com APIs REST, modelagem de bancos de dados Oracle SQL e MySQL, além de colaborar em equipe usando metodologias ágeis.',
+            'Atuei no desenvolvimento de sistemas corporativos em uma das maiores Grupos privados do setor de energia'+
+            ' elétrica do Brasil. Realizei pequenas melhorias nos sistemas da equipe de canais de atendimento desenvolvidos' +
+            ' principalmente em PowerBuilder e .NET',
+        },
+        {
+          titulo: 'Instrutor de curso de Informática',
+          instituicao: 'Instituto Mix de Profissões',
+          periodo: 'Abril 2024 - Março 2025',
+          descricao:
+            '- Instrutor de curso profissionalizante de informática básica:'+
+             ' Word, Excel, PowerPoint e Windows - Responsável por administrar e organizar o laboratório de informática' + 
+             '- Fazer manutenção nos sistemas operacionais, hardware, softwares dos computadores e da rede local de toda empresa.' +
+             '- Atentar quanto a segurança dos sistemas, detectando e eliminando virus, malwares, etc.'
+        },
+        {
+          titulo: 'Bolsista em programa de monitoria',
+          instituicao: 'CEFET-MG Campus Leopoldina',
+          periodo: 'Março 2023 - Dezembro 2023',
+          descricao:
+            'Atuei como monitor bolsista no CEFET-MG no curso de Engenharia da Computação na disciplina de Programação Orientada' +
+            'a Objetos, auxiliando os alunos' +
+            ' na compreensão dos conteúdos ministrados em aula, esclarecendo dúvidas e promovendo atividades práticas.' +
+            ' Durante meu período como monitor, consegui ajudar mais de 80% dos alunos a melhorarem suas notas na disciplina,' +
+            ' além de desenvolver minhas habilidades de comunicação.',
+        },
+        {
+          titulo : 'Coordenador de Tecnologia',
+          instituicao: 'Crea Jr-MG Leopoldina',
+          periodo: 'Março 2023 - Dezembro 2024',
+          descricao:
+            'Atuei como coordenador de tecnologia do núcleo do Crea-Junior de Leopoldina no CEFET-MG, onde fui responsável' +
+            ' por liderar a equipe, gerenciar e planejar projetos do núcleo. Durante meu período como coordenador,' +
+            ' consegui aumentar o número de projetos realizados pelo núcleo em 25% e melhorei a eficiência dos processos internos,' +
+             ' resultando em uma redução de custos de 20% através do uso de Kaban e planilhas de controle.',
+        },
+        {
+          titulo : 'Técnico de Informática',
+          instituicao: 'Freelance',
+          periodo: 'Janeiro 2022 - Abril 2024',
+          descricao:
+            'Prestei serviços técnicos de informática para clientes residenciais' +
+            ' incluindo manutenção de hardware, instalação e configuração de software, remoção de vírus e' +
+            ' otimização de sistemas. Durante esse período, atendi mais de 50 clientes, recebendo feedbacks positivos' +
+            ' pela qualidade do serviço prestado e pela agilidade no atendimento.',
         },
        
       ],
       experienciasAcademicas: [
         {
           titulo: 'Bacharelado em Ciência da Computação',
-          instituicao: 'Universidade',
-          periodo: '2020 - 2024',
+          instituicao: 'Universidade Estácio de Sá',
+          periodo: 'Janeiro 2024 - Dezembro 2025',
           descricao:
-            'Formação completa em Ciência da Computação com foco em desenvolvimento de software, estruturas de dados, algoritmos, engenharia de software e banco de dados.',
+            'Formação completa em Ciência da Computação com foco em desenvolvimento de software, estruturas de dados,' +
+            'algoritmos, engenharia de software e banco de dados.',
         },
         {
           titulo: 'Técnico em Desenvolvimento de Sistemas',
-          instituicao: 'Escola Técnica',
-          periodo: '2018 - 2020',
+          instituicao: 'SENAI-MG',
+          periodo: 'Setembro 2024 - Março 2026',
           descricao:
-            'Formação técnica focada em desenvolvimento web, programação orientada a objetos, banco de dados e metodologias de desenvolvimento de software.',
+            'Formação técnica focada em desenvolvimento web, programação funcional, banco de dados e metodologias' +
+            ' de desenvolvimento de software.',
+        },
+        {
+          titulo: 'Bacharelado em Engenharia da Computação',
+          instituicao: 'CEFET-MG Campus Leopoldina',
+          periodo: 'Janeiro 2022 - Dezembro 2023 ( Troca de Faculdade )',
+          descricao:
+            'Formação superior em Engenharia da Computação com ênfase em algoritmos e estruturas de dados,' +
+            ' analise e complexidade de algoritmos, programação orientada a objetos.',
+        },
+        {
+          titulo: 'Bcharelado em Engenharia de Controle e Automação',
+          instituicao: 'CEFET-MG Campus Leopoldina',
+          periodo: 'Janeiro 2016 - Dezembro 2021 ( Reopção de Curso )',
+          descricao:
+            'Formação superior em Engenharia de Controle e Automação com ênfase em sistemas de controle,' +
+            ' automação industrial, sistemas embarcados e robótica.',
+        },
+        {
+          titulo: 'Técnico em Mecatrônica',
+          instituicao: 'SENAI-MG',
+          periodo: 'Agosto 2012 - Dezembro 2013',
+          descricao:
+            'Formação técnica em Mecatrônica com ênfase em automação, eletrônica e manutenção industrial.',
         },
        
       ],

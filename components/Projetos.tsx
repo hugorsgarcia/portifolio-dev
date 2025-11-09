@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, CaretLeft, CaretRight } from 'phosphor-react';
+import Image from 'next/image';
 
 interface ProjetosProps {
   idioma: 'pt' | 'en';
@@ -170,9 +171,11 @@ const Projetos = ({ idioma }: ProjetosProps) => {
               className="bg-white/10 backdrop-blur-md rounded-3xl overflow-hidden shadow-2xl cursor-pointer group"
             >
               <div className="relative h-48 overflow-hidden">
-                <img
+                <Image
                   src={projeto.imagem}
                   alt={projeto.nome}
+                  width={400}
+                  height={192}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
@@ -250,9 +253,11 @@ const Projetos = ({ idioma }: ProjetosProps) => {
                   >
                     <CaretLeft size={24} weight="bold" className="text-blue-900" />
                   </button>
-                  <img
+                  <Image
                     src={projetoSelecionado.imagens[imagemAtual]}
                     alt={`${projetoSelecionado.nome} - Imagem ${imagemAtual + 1}`}
+                    width={800}
+                    height={600}
                     className="w-full h-auto rounded-2xl shadow-xl"
                   />
                   <button
