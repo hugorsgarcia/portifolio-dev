@@ -46,7 +46,7 @@ const Footer = ({ idioma }: FooterProps) => {
   };
 
   return (
-    <footer className="bg-blue-950 py-16 px-6">
+    <footer className="bg-black py-16 px-6">
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -55,7 +55,7 @@ const Footer = ({ idioma }: FooterProps) => {
           className="text-center mb-12"
         >
           <h3 className="text-5xl font-bold text-white mb-2">Hugo Garcia</h3>
-          <p className="text-cyan-200 text-xl">
+          <p className="text-white text-xl">
             {idioma === 'pt' ? 'Desenvolvedor Full Stack' : 'Full Stack Developer'}
           </p>
         </motion.div>
@@ -74,7 +74,7 @@ const Footer = ({ idioma }: FooterProps) => {
               <li>
                 <button
                   onClick={() => scrollToSection('hero')}
-                  className="text-cyan-200 hover:text-white transition-colors"
+                  className="text-white/70 hover:text-white transition-colors"
                 >
                   {textos[idioma].inicio}
                 </button>
@@ -82,7 +82,7 @@ const Footer = ({ idioma }: FooterProps) => {
               <li>
                 <button
                   onClick={() => scrollToSection('experiencia')}
-                  className="text-cyan-200 hover:text-white transition-colors"
+                  className="text-white/70 hover:text-white transition-colors"
                 >
                   {textos[idioma].experiencia}
                 </button>
@@ -90,7 +90,7 @@ const Footer = ({ idioma }: FooterProps) => {
               <li>
                 <button
                   onClick={() => scrollToSection('stack')}
-                  className="text-cyan-200 hover:text-white transition-colors"
+                  className="text-white/70 hover:text-white transition-colors"
                 >
                   {textos[idioma].stack}
                 </button>
@@ -98,7 +98,7 @@ const Footer = ({ idioma }: FooterProps) => {
               <li>
                 <button
                   onClick={() => scrollToSection('projetos')}
-                  className="text-cyan-200 hover:text-white transition-colors"
+                  className="text-white/70 hover:text-white transition-colors"
                 >
                   {textos[idioma].projetos}
                 </button>
@@ -121,7 +121,7 @@ const Footer = ({ idioma }: FooterProps) => {
                   href="https://linkedin.com/in/hugogarcia"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-cyan-200 hover:text-white transition-colors"
+                  className="text-white/70 hover:text-white transition-colors"
                 >
                   {textos[idioma].linkedin}
                 </a>
@@ -131,7 +131,7 @@ const Footer = ({ idioma }: FooterProps) => {
                   href="https://github.com/hugogarcia"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-cyan-200 hover:text-white transition-colors"
+                  className="text-white/70 hover:text-white transition-colors"
                 >
                   {textos[idioma].github}
                 </a>
@@ -141,7 +141,7 @@ const Footer = ({ idioma }: FooterProps) => {
                   href="https://instagram.com/hugogarcia"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-cyan-200 hover:text-white transition-colors"
+                  className="text-white/70 hover:text-white transition-colors"
                 >
                   {textos[idioma].instagram}
                 </a>
@@ -151,7 +151,7 @@ const Footer = ({ idioma }: FooterProps) => {
                   href="https://wa.me/5511999999999"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-cyan-200 hover:text-white transition-colors"
+                  className="text-white/70 hover:text-white transition-colors"
                 >
                   {textos[idioma].whatsapp}
                 </a>
@@ -161,7 +161,7 @@ const Footer = ({ idioma }: FooterProps) => {
                   href="https://drive.google.com/file/d/curriculo"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-cyan-200 hover:text-white transition-colors"
+                  className="text-white/70 hover:text-white transition-colors"
                 >
                   {textos[idioma].curriculo}
                 </a>
@@ -177,7 +177,7 @@ const Footer = ({ idioma }: FooterProps) => {
             className="flex items-center justify-center md:justify-start"
           >
             <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 text-center">
-              <p className="text-cyan-200 leading-relaxed">
+              <p className="text-white/70 leading-relaxed">
                 {idioma === 'pt'
                   ? 'Desenvolvendo soluções criativas e eficientes para transformar ideias em realidade.'
                   : 'Developing creative and efficient solutions to turn ideas into reality.'}
@@ -193,7 +193,7 @@ const Footer = ({ idioma }: FooterProps) => {
           transition={{ delay: 0.4 }}
           className="border-t border-white/20 pt-8 text-center"
         >
-          <p className="text-cyan-200">{textos[idioma].direitos}</p>
+          <p className="text-white/70">{textos[idioma].direitos}</p>
         </motion.div>
       </div>
     </footer>

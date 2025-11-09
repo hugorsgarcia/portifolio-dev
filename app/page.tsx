@@ -12,7 +12,7 @@ export default function Home() {
   const [idioma, setIdioma] = useState<'pt' | 'en'>('pt');
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-cyan-400 via-blue-500 to-blue-950">
+    <main className="min-h-screen bg-gradient-to-b from-blue-900 via-blue-950 to-black">
       <Navbar idioma={idioma} setIdioma={setIdioma} />
       <Hero idioma={idioma} />
       <Experiencia idioma={idioma} />
