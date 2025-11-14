@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, CaretLeft, CaretRight } from 'phosphor-react';
+import { X, CaretLeft, CaretRight, GithubLogo, Globe } from 'phosphor-react';
 import Image from 'next/image';
 
 interface ProjetosProps {
@@ -11,10 +11,13 @@ interface ProjetosProps {
 
 interface Projeto {
   nome: string;
-  imagem: string;
+  gradient: string;
+  icon: string;
   tags: string[];
   descricao: string;
   descricaoEn: string;
+  githubUrl: string;
+  liveUrl?: string;
   imagens: string[];
 }
 
@@ -35,87 +38,96 @@ const Projetos = ({ idioma }: ProjetosProps) => {
 
   const projetos: Projeto[] = [
     {
-      nome: 'Sistema de Gestão Energética',
-      imagem: 'https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg',
-      tags: ['React', 'Node.js', 'Oracle SQL'],
+      nome: 'TMDB Movies API',
+      gradient: 'from-red-500 to-pink-600',
+      icon: '🎬',
+      tags: ['Next.js', 'TypeScript', 'TMDB API'],
       descricao:
-        'Sistema corporativo desenvolvido para o Grupo Energisa que permite o gerenciamento completo de dados energéticos. Implementei funcionalidades de dashboard interativo com gráficos em tempo real, integração com APIs REST para coleta de dados de medidores inteligentes e otimização de consultas SQL para melhor performance. O sistema processa milhares de registros diariamente e é utilizado por centenas de usuários.',
+        'Aplicação web para visualização de filmes e séries populares consumindo a API do TMDB. Implementei listagem com infinite scroll, busca por título, páginas de detalhes com trailers, navegação por gêneros e layout responsivo. Sistema otimizado com Next.js Image e tratamento de erros completo.',
       descricaoEn:
-        'Corporate system developed for Grupo Energisa that enables complete energy data management. Implemented interactive dashboard features with real-time charts, REST API integration for smart meter data collection, and SQL query optimization for better performance. The system processes thousands of records daily and is used by hundreds of users.',
+        'Web application for viewing popular movies and series consuming the TMDB API. Implemented listing with infinite scroll, title search, detail pages with trailers, genre navigation and responsive layout. System optimized with Next.js Image and complete error handling.',
+      githubUrl: 'https://github.com/hugorsgarcia/tmdb-movies-api',
+      liveUrl: 'https://tmdb-movies-api.vercel.app',
       imagens: [
-        'https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg',
-        'https://images.pexels.com/photos/590041/pexels-photo-590041.jpeg',
-        'https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg',
+        'https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg',
+        'https://images.pexels.com/photos/436413/pexels-photo-436413.jpeg',
       ],
     },
     {
-      nome: 'API REST de Gestão de Usuários',
-      imagem: 'https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg',
-      tags: ['Java', 'Spring Boot', 'MySQL'],
+      nome: 'Game Boy Emulator',
+      gradient: 'from-purple-500 to-indigo-600',
+      icon: '🎮',
+      tags: ['Java', 'CPU Emulation', 'PPU'],
       descricao:
-        'API robusta e escalável desenvolvida com Spring Boot para gerenciamento de usuários e autenticação. Implementei JWT para segurança, validação de dados com Bean Validation, tratamento de exceções customizado e documentação completa com Swagger. A API suporta operações CRUD completas e inclui sistema de permissões por roles.',
+        'Emulador do Game Boy clássico (DMG) desenvolvido em Java como TCC. Implementei CPU Sharp LR35902 (baseado no Z80), PPU com precisão ciclo-a-ciclo, APU para áudio, MMU e suporte a cartuchos MBC. Sistema com timing preciso e compatibilidade com test ROMs oficiais.',
       descricaoEn:
-        'Robust and scalable API developed with Spring Boot for user management and authentication. Implemented JWT for security, data validation with Bean Validation, custom exception handling, and complete documentation with Swagger. The API supports full CRUD operations and includes a role-based permission system.',
+        'Classic Game Boy (DMG) emulator developed in Java as final project. Implemented Sharp LR35902 CPU (Z80-based), PPU with cycle-accurate precision, APU for audio, MMU and MBC cartridge support. System with precise timing and compatibility with official test ROMs.',
+      githubUrl: 'https://github.com/hugorsgarcia/gbemulator',
       imagens: [
-        'https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg',
-        'https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg',
-        'https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg',
+        'https://images.pexels.com/photos/371924/pexels-photo-371924.jpeg',
+        'https://images.pexels.com/photos/442576/pexels-photo-442576.jpeg',
       ],
     },
     {
-      nome: 'Dashboard Analítico',
-      imagem: 'https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg',
-      tags: ['React', 'TypeScript', 'MongoDB'],
+      nome: 'Sistema de Academia',
+      gradient: 'from-green-500 to-teal-600',
+      icon: '💪',
+      tags: ['Node.js', 'MySQL', 'Knex.js', 'JWT'],
       descricao:
-        'Dashboard interativo desenvolvido em React com TypeScript para visualização de dados analíticos. Implementei gráficos dinâmicos com bibliotecas de visualização, filtros avançados, exportação de relatórios em PDF/Excel e integração com MongoDB para persistência de dados. O sistema oferece insights em tempo real sobre métricas de negócio.',
+        'Backend completo para gerenciamento de academias com Node.js e MySQL. Implementei autenticação JWT com roles, gestão de alunos e treinos, sistema de check-in com QR Code, pagamentos integrados (Stripe, Mercado Pago), IA para geração de treinos personalizados e dashboard com métricas em tempo real.',
       descricaoEn:
-        'Interactive dashboard developed in React with TypeScript for analytical data visualization. Implemented dynamic charts with visualization libraries, advanced filters, PDF/Excel report export, and MongoDB integration for data persistence. The system provides real-time insights on business metrics.',
+        'Complete backend for gym management with Node.js and MySQL. Implemented JWT authentication with roles, student and workout management, QR Code check-in system, integrated payments (Stripe, Mercado Pago), AI for personalized workout generation and real-time metrics dashboard.',
+      githubUrl: 'https://github.com/hugorsgarcia/academia',
       imagens: [
+        'https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg',
+        'https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg',
+      ],
+    },
+    {
+      nome: 'API de Gerenciamento de Pedidos',
+      gradient: 'from-blue-500 to-cyan-600',
+      icon: '📦',
+      tags: ['Node.js', 'Fastify', 'MySQL', 'Knex.js'],
+      descricao:
+        'API REST para gerenciamento de pedidos com Node.js e Fastify. Sistema completo com gestão de produtos, clientes, marcas e pedidos. Implementei controle automático de estoque, cálculo de totais, transações seguras, validação com JSON Schema e documentação interativa com Swagger.',
+      descricaoEn:
+        'REST API for order management with Node.js and Fastify. Complete system with product, customer, brand and order management. Implemented automatic stock control, total calculation, secure transactions, JSON Schema validation and interactive Swagger documentation.',
+      githubUrl: 'https://github.com/hugorsgarcia/API_de_pedidos',
+      imagens: [
+        'https://images.pexels.com/photos/4464482/pexels-photo-4464482.jpeg',
+        'https://images.pexels.com/photos/3044538/pexels-photo-3044538.jpeg',
+      ],
+    },
+    {
+      nome: 'Via CEP - Sistema de Cadastro',
+      gradient: 'from-orange-500 to-red-600',
+      icon: '📍',
+      tags: ['React', 'Via CEP API', 'LocalStorage'],
+      descricao:
+        'Aplicação web para cadastro de endereços com auto-preenchimento usando CEP. Implementei integração com API ViaCEP, validação de formulário, tema claro/escuro, persistência com LocalStorage e design responsivo. Sistema com tratamento de erros e validação de email e CEP.',
+      descricaoEn:
+        'Web application for address registration with auto-fill using postal code. Implemented integration with ViaCEP API, form validation, light/dark theme, LocalStorage persistence and responsive design. System with error handling and email and postal code validation.',
+      githubUrl: 'https://github.com/hugorsgarcia/API-viaCep',
+      liveUrl: 'https://api-via-cep-one.vercel.app',
+      imagens: [
+        'https://images.pexels.com/photos/618863/pexels-photo-618863.jpeg',
         'https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg',
-        'https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg',
-        'https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg',
       ],
     },
     {
-      nome: 'E-commerce Full Stack',
-      imagem: 'https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg',
-      tags: ['React', 'Node.js', 'Express', 'MongoDB'],
+      nome: 'Cuida Plus',
+      gradient: 'from-pink-500 to-rose-600',
+      icon: '🏥',
+      tags: ['React', 'TypeScript', 'Tailwind CSS'],
       descricao:
-        'Plataforma de e-commerce completa com carrinho de compras, sistema de pagamento integrado, painel administrativo e gestão de estoque. Desenvolvi tanto o frontend responsivo quanto o backend com API REST, implementando autenticação segura, upload de imagens, sistema de busca e filtros, além de notificações em tempo real.',
+        'Sistema de saúde desenvolvido com React e TypeScript. Plataforma moderna com interface responsiva usando Tailwind CSS, focada em oferecer soluções de gestão para área da saúde. Deploy realizado na Vercel com configuração otimizada para produção.',
       descricaoEn:
-        'Complete e-commerce platform with shopping cart, integrated payment system, admin panel, and inventory management. Developed both responsive frontend and backend with REST API, implementing secure authentication, image upload, search and filter system, plus real-time notifications.',
+        'Healthcare system developed with React and TypeScript. Modern platform with responsive interface using Tailwind CSS, focused on providing management solutions for healthcare. Deployed on Vercel with optimized production configuration.',
+      githubUrl: 'https://github.com/hugorsgarcia/cuida-plus',
+      liveUrl: 'https://cuida-plus.vercel.app',
       imagens: [
-        'https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg',
-        'https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg',
-        'https://images.pexels.com/photos/1050244/pexels-photo-1050244.jpeg',
-      ],
-    },
-    {
-      nome: 'App de Gerenciamento de Tarefas',
-      imagem: 'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg',
-      tags: ['React', 'TypeScript', 'Node.js'],
-      descricao:
-        'Aplicação moderna de gerenciamento de tarefas com interface intuitiva e recursos avançados. Implementei drag-and-drop para reorganização de tarefas, sistema de tags e categorias, filtros dinâmicos, modo escuro/claro e sincronização em tempo real entre dispositivos. Utiliza Context API para gerenciamento de estado global.',
-      descricaoEn:
-        'Modern task management application with intuitive interface and advanced features. Implemented drag-and-drop for task reorganization, tag and category system, dynamic filters, dark/light mode, and real-time synchronization between devices. Uses Context API for global state management.',
-      imagens: [
-        'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg',
-        'https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg',
-        'https://images.pexels.com/photos/5052875/pexels-photo-5052875.jpeg',
-      ],
-    },
-    {
-      nome: 'Sistema de Monitoramento IoT',
-      imagem: 'https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg',
-      tags: ['Node.js', 'Express', 'MySQL'],
-      descricao:
-        'Backend para sistema de monitoramento IoT que coleta e processa dados de sensores em tempo real. Implementei WebSockets para comunicação bidirecional, sistema de alertas automáticos, armazenamento otimizado de séries temporais e API REST para consulta de histórico. O sistema processa mais de 10 mil leituras por minuto.',
-      descricaoEn:
-        'Backend for IoT monitoring system that collects and processes sensor data in real-time. Implemented WebSockets for bidirectional communication, automatic alert system, optimized time series storage, and REST API for history queries. The system processes over 10 thousand readings per minute.',
-      imagens: [
-        'https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg',
-        'https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg',
-        'https://images.pexels.com/photos/159201/circuit-circuit-board-resistor-computer-159201.jpeg',
+        'https://images.pexels.com/photos/48604/pexels-photo-48604.jpeg',
+        'https://images.pexels.com/photos/4386431/pexels-photo-4386431.jpeg',
       ],
     },
   ];
@@ -167,32 +179,53 @@ const Projetos = ({ idioma }: ProjetosProps) => {
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
               whileHover={{ scale: 1.05, y: -10 }}
-              onClick={() => abrirModal(projeto)}
-              className="bg-white/10 backdrop-blur-md rounded-3xl overflow-hidden shadow-2xl cursor-pointer group"
+              className="bg-white/10 backdrop-blur-md rounded-3xl overflow-hidden shadow-2xl group"
             >
-              <div className="relative h-48 overflow-hidden">
-                <Image
-                  src={projeto.imagem}
-                  alt={projeto.nome}
-                  width={400}
-                  height={192}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+              <div className={`relative h-48 flex items-center justify-center bg-gradient-to-br ${projeto.gradient}`}>
+                <span className="text-8xl">{projeto.icon}</span>
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-bold text-white mb-4">
                   {projeto.nome}
                 </h3>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2 mb-4">
                   {projeto.tags.map((tag, i) => (
                     <span
                       key={i}
-                      className="px-3 py-1 bg-cyan-400/20 text-cyan-200 rounded-full text-sm font-semibold"
+                      className="px-3 py-1 bg-white/20 text-white rounded-full text-sm font-semibold"
                     >
                       {tag}
                     </span>
                   ))}
+                </div>
+                <div className="flex gap-3">
+                  <a
+                    href={projeto.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex-1 flex items-center justify-center gap-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-xl transition-all font-semibold"
+                  >
+                    <GithubLogo size={20} weight="fill" />
+                    GitHub
+                  </a>
+                  {projeto.liveUrl ? (
+                    <a
+                      href={projeto.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-xl transition-all font-semibold"
+                    >
+                      <Globe size={20} weight="fill" />
+                      Demo
+                    </a>
+                  ) : (
+                    <button
+                      onClick={() => abrirModal(projeto)}
+                      className="flex-1 flex items-center justify-center gap-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-xl transition-all font-semibold"
+                    >
+                      Ver Mais
+                    </button>
+                  )}
                 </div>
               </div>
             </motion.div>
@@ -214,72 +247,100 @@ const Projetos = ({ idioma }: ProjetosProps) => {
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.8, opacity: 0 }}
               onClick={(e) => e.stopPropagation()}
-              className="bg-white rounded-3xl max-w-6xl w-full max-h-[90vh] overflow-hidden shadow-2xl"
+              className="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl"
             >
-              <div className="flex flex-col lg:flex-row h-full">
-                <div className="lg:w-1/2 p-8 overflow-y-auto">
-                  <div className="flex justify-between items-start mb-6">
+              <div className="p-8">
+                <div className="flex justify-between items-start mb-6">
+                  <div className="flex items-center gap-4">
+                    <span className="text-6xl">{projetoSelecionado.icon}</span>
                     <h3 className="text-3xl font-bold text-blue-900">
                       {projetoSelecionado.nome}
                     </h3>
-                    <button
-                      onClick={fecharModal}
-                      className="text-blue-900 hover:bg-blue-100 p-2 rounded-full transition-colors"
+                  </div>
+                  <button
+                    onClick={fecharModal}
+                    className="text-blue-900 hover:bg-blue-100 p-2 rounded-full transition-colors"
+                  >
+                    <X size={28} weight="bold" />
+                  </button>
+                </div>
+                
+                <div className="flex flex-wrap gap-2 mb-6">
+                  {projetoSelecionado.tags.map((tag, i) => (
+                    <span
+                      key={i}
+                      className="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold"
                     >
-                      <X size={28} weight="bold" />
-                    </button>
-                  </div>
-                  <div className="flex flex-wrap gap-2 mb-6">
-                    {projetoSelecionado.tags.map((tag, i) => (
-                      <span
-                        key={i}
-                        className="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                  <p className="text-gray-700 leading-relaxed text-lg">
-                    {idioma === 'pt'
-                      ? projetoSelecionado.descricao
-                      : projetoSelecionado.descricaoEn}
-                  </p>
+                      {tag}
+                    </span>
+                  ))}
                 </div>
 
-                <div className="lg:w-1/2 bg-gray-100 p-8 flex items-center justify-center relative">
-                  <button
-                    onClick={imagemAnterior}
-                    className="absolute left-4 z-10 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg transition-all"
+                <p className="text-gray-700 leading-relaxed text-lg mb-8">
+                  {idioma === 'pt'
+                    ? projetoSelecionado.descricao
+                    : projetoSelecionado.descricaoEn}
+                </p>
+
+                <div className="flex gap-4">
+                  <a
+                    href={projetoSelecionado.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex-1 flex items-center justify-center gap-2 bg-gray-900 hover:bg-gray-800 text-white px-6 py-3 rounded-xl transition-all font-semibold"
                   >
-                    <CaretLeft size={24} weight="bold" className="text-blue-900" />
-                  </button>
-                  <Image
-                    src={projetoSelecionado.imagens[imagemAtual]}
-                    alt={`${projetoSelecionado.nome} - Imagem ${imagemAtual + 1}`}
-                    width={800}
-                    height={600}
-                    className="w-full h-auto rounded-2xl shadow-xl"
-                  />
-                  <button
-                    onClick={proximaImagem}
-                    className="absolute right-4 z-10 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg transition-all"
-                  >
-                    <CaretRight size={24} weight="bold" className="text-blue-900" />
-                  </button>
-                  <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex gap-2">
-                    {projetoSelecionado.imagens.map((_, i) => (
-                      <button
-                        key={i}
-                        onClick={() => setImagemAtual(i)}
-                        className={`w-3 h-3 rounded-full transition-all ${
-                          i === imagemAtual
-                            ? 'bg-blue-600 w-8'
-                            : 'bg-white/60 hover:bg-white'
-                        }`}
-                      />
-                    ))}
-                  </div>
+                    <GithubLogo size={24} weight="fill" />
+                    Ver no GitHub
+                  </a>
+                  {projetoSelecionado.liveUrl && (
+                    <a
+                      href={projetoSelecionado.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl transition-all font-semibold"
+                    >
+                      <Globe size={24} weight="fill" />
+                      Ver Demo
+                    </a>
+                  )}
                 </div>
+
+                {projetoSelecionado.imagens.length > 0 && (
+                  <div className="mt-8 relative">
+                    <button
+                      onClick={imagemAnterior}
+                      className="absolute left-4 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg transition-all"
+                    >
+                      <CaretLeft size={24} weight="bold" className="text-blue-900" />
+                    </button>
+                    <Image
+                      src={projetoSelecionado.imagens[imagemAtual]}
+                      alt={`${projetoSelecionado.nome} - Imagem ${imagemAtual + 1}`}
+                      width={800}
+                      height={450}
+                      className="w-full h-auto rounded-2xl shadow-xl"
+                    />
+                    <button
+                      onClick={proximaImagem}
+                      className="absolute right-4 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg transition-all"
+                    >
+                      <CaretRight size={24} weight="bold" className="text-blue-900" />
+                    </button>
+                    <div className="flex justify-center gap-2 mt-4">
+                      {projetoSelecionado.imagens.map((_, i) => (
+                        <button
+                          key={i}
+                          onClick={() => setImagemAtual(i)}
+                          className={`w-3 h-3 rounded-full transition-all ${
+                            i === imagemAtual
+                              ? 'bg-blue-600 w-8'
+                              : 'bg-gray-300 hover:bg-gray-400'
+                          }`}
+                        />
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
             </motion.div>
           </motion.div>

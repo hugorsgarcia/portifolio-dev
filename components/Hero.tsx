@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 import {
   LinkedinLogo,
   GithubLogo,
@@ -80,10 +81,15 @@ const Hero = ({ idioma }: HeroProps) => {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mb-8"
         >
-          <div className="w-48 h-48 mx-auto rounded-full bg-white p-2 shadow-2xl">
-            <div className="w-full h-full rounded-full bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-white text-6xl font-bold">
-              HG
-            </div>
+          <div className="w-48 h-48 mx-auto rounded-full bg-white p-2 shadow-2xl overflow-hidden">
+            <Image
+              src="/profile.jpg"
+              alt="Hugo Garcia"
+              width={192}
+              height={192}
+              className="w-full h-full rounded-full object-cover"
+              priority
+            />
           </div>
         </motion.div>
 
