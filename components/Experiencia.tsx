@@ -13,6 +13,7 @@ interface ExperienciaItem {
   instituicao: string;
   periodo: string;
   descricao: string;
+  atual?: boolean;
 }
 
 const Experiencia = ({ idioma }: ExperienciaProps) => {
@@ -25,176 +26,197 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
       titulo: 'Experiência',
       profissional: 'Profissional',
       academica: 'Acadêmica',
+      badgeAtual: 'Atual',
       experienciasProfissionais: [
+        {
+          titulo: 'Programador de Sistemas',
+          instituicao: 'Grupo Energisa',
+          periodo: 'Janeiro 2026 — Presente',
+          descricao:
+            'Atuações e entregas em projetos corporativos: Integração de Borderôs de RH (TOTVS RM (ERP) – SICPG – XTPG). ' +
+            'Projeto de Geração Automática de Borderôs - SICPG (PowerBuilder). ' +
+            'Regime híbrido em Cataguases, Minas Gerais.',
+          atual: true,
+        },
         {
           titulo: 'Estagiário em Desenvolvimento de Sistemas',
           instituicao: 'Grupo Energisa',
-          periodo: 'Janeiro 2025 - Dezembro 2025',
+          periodo: 'Janeiro 2025 — Dezembro 2025',
           descricao:
-            'Atuei no desenvolvimento de sistemas corporativos em uma das maiores Grupos privados do setor de energia'+
+            'Atuei no desenvolvimento de sistemas corporativos em uma das maiores Grupos privados do setor de energia' +
             ' elétrica do Brasil. Realizei pequenas melhorias nos sistemas da equipe de canais de atendimento desenvolvidos' +
-            ' principalmente em PowerBuilder e .NET',
+            ' principalmente em PowerBuilder e .NET.',
         },
         {
-          titulo: 'Instrutor de curso de Informática',
+          titulo: 'Instrutor de Curso de Informática',
           instituicao: 'Instituto Mix de Profissões',
-          periodo: 'Abril 2024 - Março 2025',
+          periodo: 'Abril 2024 — Março 2025',
           descricao:
-            '- Instrutor de curso profissionalizante de informática básica:'+
-             ' Word, Excel, PowerPoint e Windows - Responsável por administrar e organizar o laboratório de informática' + 
-             '- Fazer manutenção nos sistemas operacionais, hardware, softwares dos computadores e da rede local de toda empresa.' +
-             '- Atentar quanto a segurança dos sistemas, detectando e eliminando virus, malwares, etc.'
+            'Instrutor de curso profissionalizante de informática básica: Word, Excel, PowerPoint e Windows. ' +
+            'Responsável por administrar e organizar o laboratório de informática. ' +
+            'Manutenção em sistemas operacionais, hardware, softwares e rede local.',
         },
         {
-          titulo: 'Bolsista em programa de monitoria',
+          titulo: 'Bolsista em Programa de Monitoria',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'Março 2023 - Dezembro 2023',
+          periodo: 'Março 2023 — Dezembro 2023',
           descricao:
-            'Atuei como monitor bolsista no CEFET-MG no curso de Engenharia da Computação na disciplina de Programação Orientada' +
-            'a Objetos, auxiliando os alunos' +
-            ' na compreensão dos conteúdos ministrados em aula, esclarecendo dúvidas e promovendo atividades práticas.' +
-            ' Durante meu período como monitor, consegui ajudar mais de 80% dos alunos a melhorarem suas notas na disciplina,' +
-            ' além de desenvolver minhas habilidades de comunicação.',
+            'Monitor bolsista no curso de Engenharia da Computação na disciplina de Programação Orientada a Objetos. ' +
+            'Ajudei mais de 80% dos alunos a melhorarem suas notas na disciplina.',
         },
         {
-          titulo : 'Coordenador de Tecnologia',
+          titulo: 'Coordenador de Tecnologia',
           instituicao: 'Crea Jr-MG Leopoldina',
-          periodo: 'Março 2023 - Dezembro 2024',
+          periodo: 'Março 2023 — Dezembro 2024',
           descricao:
-            'Atuei como coordenador de tecnologia do núcleo do Crea-Junior de Leopoldina no CEFET-MG, onde fui responsável' +
-            ' por liderar a equipe, gerenciar e planejar projetos do núcleo. Durante meu período como coordenador,' +
-            ' consegui aumentar o número de projetos realizados pelo núcleo em 25% e melhorei a eficiência dos processos internos,' +
-             ' resultando em uma redução de custos de 20% através do uso de Kaban e planilhas de controle.',
+            'Liderei a equipe de tecnologia do núcleo Crea-Junior no CEFET-MG. ' +
+            'Aumentei o número de projetos em 25% e reduzi custos em 20% com Kanban e planilhas de controle.',
         },
         {
-          titulo : 'Técnico de Informática',
+          titulo: 'Técnico de Informática',
           instituicao: 'Freelance',
-          periodo: 'Janeiro 2022 - Abril 2024',
+          periodo: 'Janeiro 2022 — Abril 2024',
           descricao:
-            'Prestei serviços técnicos de informática para clientes residenciais' +
-            ' incluindo manutenção de hardware, instalação e configuração de software, remoção de vírus e' +
-            ' otimização de sistemas. Durante esse período, atendi mais de 50 clientes, recebendo feedbacks positivos' +
-            ' pela qualidade do serviço prestado e pela agilidade no atendimento.',
+            'Serviços técnicos para clientes residenciais: manutenção de hardware, instalação de software, ' +
+            'remoção de vírus e otimização de sistemas. Mais de 50 clientes atendidos.',
         },
-       
       ],
       experienciasAcademicas: [
         {
           titulo: 'Bacharelado em Ciência da Computação',
           instituicao: 'Universidade Estácio de Sá',
-          periodo: 'Janeiro 2024 - Dezembro 2025',
+          periodo: 'Janeiro 2024 — Dezembro 2025',
           descricao:
-            'Formação completa em Ciência da Computação com foco em desenvolvimento de software, estruturas de dados,' +
+            'Formação completa em Ciência da Computação com foco em desenvolvimento de software, estruturas de dados, ' +
             'algoritmos, engenharia de software e banco de dados.',
         },
         {
           titulo: 'Técnico em Desenvolvimento de Sistemas',
           instituicao: 'SENAI-MG',
-          periodo: 'Setembro 2024 - Março 2026',
+          periodo: 'Setembro 2024 — Março 2026',
           descricao:
-            'Formação técnica focada em desenvolvimento web, programação funcional, banco de dados e metodologias' +
-            ' de desenvolvimento de software.',
+            'Formação técnica focada em desenvolvimento web, programação funcional, banco de dados e metodologias ' +
+            'de desenvolvimento de software.',
         },
         {
           titulo: 'Bacharelado em Engenharia da Computação',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'Janeiro 2022 - Dezembro 2023 ( Troca de Faculdade )',
+          periodo: 'Janeiro 2022 — Dezembro 2023 (Troca de Faculdade)',
           descricao:
-            'Formação superior em Engenharia da Computação com ênfase em algoritmos e estruturas de dados,' +
-            ' analise e complexidade de algoritmos, programação orientada a objetos.',
+            'Formação superior em Engenharia da Computação com ênfase em algoritmos e estruturas de dados, ' +
+            'análise e complexidade de algoritmos, programação orientada a objetos.',
         },
         {
-          titulo: 'Bcharelado em Engenharia de Controle e Automação',
+          titulo: 'Bacharelado em Engenharia de Controle e Automação',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'Janeiro 2016 - Dezembro 2021 ( Reopção de Curso )',
+          periodo: 'Janeiro 2016 — Dezembro 2021 (Reopção de Curso)',
           descricao:
-            'Formação superior em Engenharia de Controle e Automação com ênfase em sistemas de controle,' +
-            ' automação industrial, sistemas embarcados e robótica.',
+            'Formação superior em Engenharia de Controle e Automação com ênfase em sistemas de controle, ' +
+            'automação industrial, sistemas embarcados e robótica.',
         },
         {
           titulo: 'Técnico em Mecatrônica',
           instituicao: 'SENAI-MG',
-          periodo: 'Agosto 2012 - Dezembro 2013',
+          periodo: 'Agosto 2012 — Dezembro 2013',
           descricao:
             'Formação técnica em Mecatrônica com ênfase em automação, eletrônica e manutenção industrial.',
         },
-       
       ],
     },
     en: {
       titulo: 'Experience',
       profissional: 'Professional',
       academica: 'Academic',
+      badgeAtual: 'Current',
       experienciasProfissionais: [
         {
-          titulo: 'Systems Development Intern',
-          instituicao: 'Energisa Group',
-          periodo: 'January 2025 - December 2025',
+          titulo: 'Systems Programmer',
+          instituicao: 'Grupo Energisa',
+          periodo: 'January 2026 — Present',
           descricao:
-            'Worked on corporate systems development at one of the largest private energy Groups in Brazil. Made small improvements to customer service channel systems developed mainly in PowerBuilder and .NET',
+            'Corporate project deliveries: HR Borderô Integration (TOTVS RM (ERP) – SICPG – XTPG). ' +
+            'Automatic Borderô Generation Project - SICPG (PowerBuilder). ' +
+            'Hybrid work in Cataguases, Minas Gerais, Brazil.',
+          atual: true,
+        },
+        {
+          titulo: 'Systems Development Intern',
+          instituicao: 'Grupo Energisa',
+          periodo: 'January 2025 — December 2025',
+          descricao:
+            'Worked on corporate systems development at one of the largest private energy groups in Brazil. ' +
+            'Made improvements to customer service channel systems developed in PowerBuilder and .NET.',
         },
         {
           titulo: 'Computer Course Instructor',
           instituicao: 'Instituto Mix de Profissões',
-          periodo: 'April 2024 - March 2025',
+          periodo: 'April 2024 — March 2025',
           descricao:
-            '- Instructor of professional basic computer course: Word, Excel, PowerPoint and Windows - Responsible for managing and organizing the computer lab - Perform maintenance on operating systems, hardware, software on computers and the local network throughout the company. - Attend to system security, detecting and eliminating viruses, malware, etc.',
+            'Professional basic computer course instructor: Word, Excel, PowerPoint and Windows. ' +
+            'Managed the computer lab. Maintained OS, hardware, software and local network.',
         },
         {
           titulo: 'Scholarship Holder in Monitoring Program',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'March 2023 - December 2023',
+          periodo: 'March 2023 — December 2023',
           descricao:
-            'Worked as a scholarship monitor at CEFET-MG in the Computer Engineering course in the Object-Oriented Programming discipline, assisting students in understanding the content taught in class, clarifying doubts and promoting practical activities. During my time as a monitor, I was able to help more than 80% of students improve their grades in the discipline, in addition to developing my communication skills.',
+            'Scholarship monitor in the Object-Oriented Programming discipline for Computer Engineering. ' +
+            'Helped more than 80% of students improve their grades.',
         },
         {
           titulo: 'Technology Coordinator',
           instituicao: 'Crea Jr-MG Leopoldina',
-          periodo: 'March 2023 - December 2024',
+          periodo: 'March 2023 — December 2024',
           descricao:
-            'Worked as technology coordinator of the Crea-Junior nucleus in Leopoldina at CEFET-MG, where I was responsible for leading the team, managing and planning nucleus projects. During my time as coordinator, I managed to increase the number of projects carried out by the nucleus by 25% and improved the efficiency of internal processes, resulting in a 20% cost reduction through the use of Kanban and control spreadsheets.',
+            'Led the technology team at CEFET-MG Crea-Junior chapter. ' +
+            'Increased project output by 25% and reduced costs by 20% using Kanban.',
         },
         {
           titulo: 'IT Technician',
           instituicao: 'Freelance',
-          periodo: 'January 2022 - April 2024',
+          periodo: 'January 2022 — April 2024',
           descricao:
-            'Provided technical IT services to residential clients including hardware maintenance, software installation and configuration, virus removal and system optimization. During this period, I served over 50 clients, receiving positive feedback for the quality of service provided and agility in service.',
+            'Technical IT services for residential clients: hardware maintenance, software installation, ' +
+            'virus removal and system optimization. Served over 50 clients.',
         },
       ],
       experienciasAcademicas: [
         {
           titulo: 'Bachelor of Computer Science',
           instituicao: 'Universidade Estácio de Sá',
-          periodo: 'January 2024 - December 2025',
+          periodo: 'January 2024 — December 2025',
           descricao:
-            'Complete Computer Science degree focused on software development, data structures, algorithms, software engineering and databases.',
+            'Complete Computer Science degree focused on software development, data structures, algorithms, ' +
+            'software engineering and databases.',
         },
         {
           titulo: 'Technical Degree in Systems Development',
           instituicao: 'SENAI-MG',
-          periodo: 'September 2024 - March 2026',
+          periodo: 'September 2024 — March 2026',
           descricao:
-            'Technical training focused on web development, functional programming, databases and software development methodologies.',
+            'Technical training focused on web development, functional programming, databases and ' +
+            'software development methodologies.',
         },
         {
           titulo: 'Bachelor of Computer Engineering',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'January 2022 - December 2023 (College Transfer)',
+          periodo: 'January 2022 — December 2023 (College Transfer)',
           descricao:
-            'Higher education in Computer Engineering with emphasis on algorithms and data structures, algorithm analysis and complexity, object-oriented programming.',
+            'Higher education in Computer Engineering with emphasis on algorithms and data structures, ' +
+            'algorithm analysis and complexity, object-oriented programming.',
         },
         {
           titulo: 'Bachelor of Control and Automation Engineering',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'January 2016 - December 2021 (Course Change)',
+          periodo: 'January 2016 — December 2021 (Course Change)',
           descricao:
-            'Higher education in Control and Automation Engineering with emphasis on control systems, industrial automation, embedded systems and robotics.',
+            'Higher education in Control and Automation Engineering with emphasis on control systems, ' +
+            'industrial automation, embedded systems and robotics.',
         },
         {
           titulo: 'Technical Degree in Mechatronics',
           instituicao: 'SENAI-MG',
-          periodo: 'August 2012 - December 2013',
+          periodo: 'August 2012 — December 2013',
           descricao:
             'Technical training in Mechatronics with emphasis on automation, electronics and industrial maintenance.',
         },
@@ -209,67 +231,91 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
 
   return (
     <section id="experiencia" className="py-24 px-6">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-5xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-5xl font-bold text-white text-center mb-16"
+          className="text-4xl font-bold text-white text-center mb-16 tracking-tight"
         >
           {textos[idioma].titulo}
         </motion.h2>
 
-        <div className="flex justify-center gap-4 mb-12">
+        {/* Tabs */}
+        <div className="flex justify-center gap-3 mb-14">
           <button
             onClick={() => setAbaAtiva('profissional')}
-            className={`flex items-center gap-3 px-8 py-4 rounded-2xl font-semibold transition-all ${
+            className={`flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 ${
               abaAtiva === 'profissional'
-                ? 'bg-white text-blue-600 shadow-xl scale-105'
-                : 'bg-white/20 text-white hover:bg-white/30'
+                ? 'bg-teal-400/15 text-teal-300 border border-teal-400/30'
+                : 'glass-card text-white/50 hover:text-white/70'
             }`}
           >
-            <BriefcaseMetal size={24} weight="fill" />
+            <BriefcaseMetal size={18} weight="regular" />
             {textos[idioma].profissional}
           </button>
           <button
             onClick={() => setAbaAtiva('academica')}
-            className={`flex items-center gap-3 px-8 py-4 rounded-2xl font-semibold transition-all ${
+            className={`flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 ${
               abaAtiva === 'academica'
-                ? 'bg-white text-blue-600 shadow-xl scale-105'
-                : 'bg-white/20 text-white hover:bg-white/30'
+                ? 'bg-teal-400/15 text-teal-300 border border-teal-400/30'
+                : 'glass-card text-white/50 hover:text-white/70'
             }`}
           >
-            <GraduationCap size={24} weight="fill" />
+            <GraduationCap size={18} weight="regular" />
             {textos[idioma].academica}
           </button>
         </div>
 
+        {/* Timeline */}
         <motion.div
           key={abaAtiva}
-          initial={{ opacity: 0, x: -50 }}
-          animate={{ opacity: 1, x: 0 }}
-          exit={{ opacity: 0, x: 50 }}
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
-          className="space-y-6"
+          className="relative"
         >
-          {experienciasAtivas.map((exp, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: index * 0.1 }}
-              className="bg-white/10 backdrop-blur-md rounded-3xl p-8 shadow-2xl"
-            >
-              <h3 className="text-3xl font-bold text-white mb-2">
-                {exp.titulo}
-              </h3>
-              <p className="text-xl text-cyan-200 mb-2">{exp.instituicao}</p>
-              <p className="text-white/70 mb-6">{exp.periodo}</p>
-              <p className="text-white/90 leading-relaxed text-lg">
-                {exp.descricao}
-              </p>
-            </motion.div>
-          ))}
+          {/* Vertical line */}
+          <div className="absolute left-6 md:left-8 top-0 bottom-0 w-px bg-white/10"></div>
+
+          <div className="space-y-6">
+            {experienciasAtivas.map((exp, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: index * 0.08 }}
+                className="relative pl-16 md:pl-20"
+              >
+                {/* Timeline dot */}
+                <div
+                  className={`absolute left-[18px] md:left-[26px] top-6 w-3 h-3 rounded-full ${
+                    exp.atual
+                      ? 'bg-teal-400 badge-atual'
+                      : 'bg-white/20'
+                  }`}
+                ></div>
+
+                <div className="glass-card rounded-2xl p-6 transition-all duration-300 hover:border-white/15">
+                  <div className="flex items-start justify-between flex-wrap gap-2 mb-2">
+                    <h3 className="text-lg font-semibold text-white">
+                      {exp.titulo}
+                    </h3>
+                    {exp.atual && (
+                      <span className="px-3 py-1 bg-teal-400/15 text-teal-300 text-xs font-medium rounded-full border border-teal-400/20">
+                        {textos[idioma].badgeAtual}
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-teal-300 text-sm mb-1">{exp.instituicao}</p>
+                  <p className="text-white/60 text-xs mb-4 font-light">{exp.periodo}</p>
+                  <p className="text-white/80 text-sm leading-relaxed">
+                    {exp.descricao}
+                  </p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
         </motion.div>
       </div>
     </section>
