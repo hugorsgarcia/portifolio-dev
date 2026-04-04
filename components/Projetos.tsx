@@ -11,7 +11,6 @@ interface ProjetosProps {
 
 interface Projeto {
   nome: string;
-  gradient: string;
   icon: string;
   tags: string[];
   descricao: string;
@@ -30,16 +29,17 @@ const Projetos = ({ idioma }: ProjetosProps) => {
   const textos = {
     pt: {
       titulo: 'Projetos',
+      verMais: 'Ver Mais',
     },
     en: {
       titulo: 'Projects',
+      verMais: 'See More',
     },
   };
 
   const projetos: Projeto[] = [
     {
       nome: 'TMDB Movies API',
-      gradient: 'from-red-500 to-pink-600',
       icon: '🎬',
       tags: ['Next.js', 'TypeScript', 'TMDB API'],
       descricao:
@@ -55,7 +55,6 @@ const Projetos = ({ idioma }: ProjetosProps) => {
     },
     {
       nome: 'Game Boy Emulator',
-      gradient: 'from-purple-500 to-indigo-600',
       icon: '🎮',
       tags: ['Java', 'CPU Emulation', 'PPU'],
       descricao:
@@ -70,7 +69,6 @@ const Projetos = ({ idioma }: ProjetosProps) => {
     },
     {
       nome: 'Sistema de Academia',
-      gradient: 'from-green-500 to-teal-600',
       icon: '💪',
       tags: ['Node.js', 'MySQL', 'Knex.js', 'JWT'],
       descricao:
@@ -85,7 +83,6 @@ const Projetos = ({ idioma }: ProjetosProps) => {
     },
     {
       nome: 'API de Gerenciamento de Pedidos',
-      gradient: 'from-blue-500 to-cyan-600',
       icon: '📦',
       tags: ['Node.js', 'Fastify', 'MySQL', 'Knex.js'],
       descricao:
@@ -99,24 +96,22 @@ const Projetos = ({ idioma }: ProjetosProps) => {
       ],
     },
     {
-      nome: 'Via CEP - Sistema de Cadastro',
-      gradient: 'from-orange-500 to-red-600',
-      icon: '📍',
-      tags: ['React', 'Via CEP API', 'LocalStorage'],
+      nome: 'Rango - Sistema de Gestão de Pedidos',
+      icon: '🍔',
+      tags: ['React', 'TypeScript', 'Node.js'],
       descricao:
-        'Aplicação web para cadastro de endereços com auto-preenchimento usando CEP. Implementei integração com API ViaCEP, validação de formulário, tema claro/escuro, persistência com LocalStorage e design responsivo. Sistema com tratamento de erros e validação de email e CEP.',
+        'Sistema de gestão de pedidos projetado para otimizar o atendimento em restaurantes e lanchonetes. A plataforma oferece controle de cardápio, registro de pedidos e acompanhamento em tempo real para melhorar a eficiência operacional.',
       descricaoEn:
-        'Web application for address registration with auto-fill using postal code. Implemented integration with ViaCEP API, form validation, light/dark theme, LocalStorage persistence and responsive design. System with error handling and email and postal code validation.',
-      githubUrl: 'https://github.com/hugorsgarcia/API-viaCep',
-      liveUrl: 'https://api-via-cep-one.vercel.app',
+        'Order management system designed to optimize service in restaurants and snack bars. The platform offers menu control, order registration, and real-time tracking to improve operational efficiency.',
+      githubUrl: 'https://github.com/hdldev123/sistema-rango',
+      liveUrl: 'https://sistema-rango.vercel.app',
       imagens: [
-        'https://images.pexels.com/photos/618863/pexels-photo-618863.jpeg',
-        'https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg',
+        'https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg',
+        'https://images.pexels.com/photos/262047/pexels-photo-262047.jpeg',
       ],
     },
     {
       nome: 'Cuida Plus',
-      gradient: 'from-pink-500 to-rose-600',
       icon: '🏥',
       tags: ['React', 'TypeScript', 'Tailwind CSS'],
       descricao:
@@ -160,52 +155,56 @@ const Projetos = ({ idioma }: ProjetosProps) => {
 
   return (
     <section id="projetos" className="py-24 px-6">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-5xl font-bold text-white text-center mb-16"
+          className="text-4xl font-bold text-white text-center mb-16 tracking-tight"
         >
           {textos[idioma].titulo}
         </motion.h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {projetos.map((projeto, index) => (
             <motion.div
               key={index}
-              initial={{ opacity: 0, y: 50 }}
+              initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              whileHover={{ scale: 1.05, y: -10 }}
-              className="bg-white/10 backdrop-blur-md rounded-3xl overflow-hidden shadow-2xl group"
+              transition={{ delay: index * 0.08 }}
+              whileHover={{ y: -6 }}
+              className="glass-card glass-card-hover rounded-2xl overflow-hidden transition-all duration-300 group"
             >
-              <div className={`relative h-48 flex items-center justify-center bg-gradient-to-br ${projeto.gradient}`}>
-                <span className="text-8xl">{projeto.icon}</span>
+              {/* Icon header */}
+              <div className="h-32 flex items-center justify-center bg-white/[0.02]">
+                <span className="text-6xl group-hover:scale-110 transition-transform duration-300">
+                  {projeto.icon}
+                </span>
               </div>
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-white mb-4">
+
+              <div className="p-5">
+                <h3 className="text-base font-semibold text-white mb-3">
                   {projeto.nome}
                 </h3>
-                <div className="flex flex-wrap gap-2 mb-4">
+                <div className="flex flex-wrap gap-1.5 mb-4">
                   {projeto.tags.map((tag, i) => (
                     <span
                       key={i}
-                      className="px-3 py-1 bg-white/20 text-white rounded-full text-sm font-semibold"
+                      className="px-2.5 py-1 bg-white/[0.06] text-white/50 rounded-full text-[11px] font-medium"
                     >
                       {tag}
                     </span>
                   ))}
                 </div>
-                <div className="flex gap-3">
+                <div className="flex gap-2">
                   <a
                     href={projeto.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 flex items-center justify-center gap-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-xl transition-all font-semibold"
+                    className="flex-1 flex items-center justify-center gap-1.5 glass-card hover:bg-white/10 text-white/50 hover:text-white/80 px-3 py-2 rounded-xl transition-all duration-300 text-xs font-medium"
                   >
-                    <GithubLogo size={20} weight="fill" />
+                    <GithubLogo size={14} weight="regular" />
                     GitHub
                   </a>
                   {projeto.liveUrl ? (
@@ -213,17 +212,17 @@ const Projetos = ({ idioma }: ProjetosProps) => {
                       href={projeto.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-xl transition-all font-semibold"
+                      className="flex-1 flex items-center justify-center gap-1.5 bg-teal-400/10 hover:bg-teal-400/20 text-teal-300/70 hover:text-teal-300 border border-teal-400/15 px-3 py-2 rounded-xl transition-all duration-300 text-xs font-medium"
                     >
-                      <Globe size={20} weight="fill" />
+                      <Globe size={14} weight="regular" />
                       Demo
                     </a>
                   ) : (
                     <button
                       onClick={() => abrirModal(projeto)}
-                      className="flex-1 flex items-center justify-center gap-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-xl transition-all font-semibold"
+                      className="flex-1 flex items-center justify-center gap-1.5 glass-card hover:bg-white/10 text-white/50 hover:text-white/80 px-3 py-2 rounded-xl transition-all duration-300 text-xs font-medium"
                     >
-                      Ver Mais
+                      {textos[idioma].verMais}
                     </button>
                   )}
                 </div>
@@ -233,74 +232,75 @@ const Projetos = ({ idioma }: ProjetosProps) => {
         </div>
       </div>
 
+      {/* Modal */}
       <AnimatePresence>
         {projetoSelecionado && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-6"
+            className="fixed inset-0 bg-black/80 backdrop-blur-xl z-50 flex items-center justify-center p-6"
             onClick={fecharModal}
           >
             <motion.div
-              initial={{ scale: 0.8, opacity: 0 }}
+              initial={{ scale: 0.9, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.8, opacity: 0 }}
+              exit={{ scale: 0.9, opacity: 0 }}
               onClick={(e) => e.stopPropagation()}
-              className="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl"
+              className="bg-gray-950 border border-white/10 rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto"
             >
               <div className="p-8">
                 <div className="flex justify-between items-start mb-6">
-                  <div className="flex items-center gap-4">
-                    <span className="text-6xl">{projetoSelecionado.icon}</span>
-                    <h3 className="text-3xl font-bold text-blue-900">
+                  <div className="flex items-center gap-3">
+                    <span className="text-4xl">{projetoSelecionado.icon}</span>
+                    <h3 className="text-2xl font-bold text-white">
                       {projetoSelecionado.nome}
                     </h3>
                   </div>
                   <button
                     onClick={fecharModal}
-                    className="text-blue-900 hover:bg-blue-100 p-2 rounded-full transition-colors"
+                    className="text-white/40 hover:text-white/80 p-2 rounded-full transition-colors"
                   >
-                    <X size={28} weight="bold" />
+                    <X size={24} weight="regular" />
                   </button>
                 </div>
-                
+
                 <div className="flex flex-wrap gap-2 mb-6">
                   {projetoSelecionado.tags.map((tag, i) => (
                     <span
                       key={i}
-                      className="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold"
+                      className="px-3 py-1.5 bg-teal-400/10 text-teal-300/70 rounded-full text-xs font-medium border border-teal-400/10"
                     >
                       {tag}
                     </span>
                   ))}
                 </div>
 
-                <p className="text-gray-700 leading-relaxed text-lg mb-8">
+                <p className="text-white/50 leading-relaxed text-sm mb-8 font-light">
                   {idioma === 'pt'
                     ? projetoSelecionado.descricao
                     : projetoSelecionado.descricaoEn}
                 </p>
 
-                <div className="flex gap-4">
+                <div className="flex gap-3">
                   <a
                     href={projetoSelecionado.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 flex items-center justify-center gap-2 bg-gray-900 hover:bg-gray-800 text-white px-6 py-3 rounded-xl transition-all font-semibold"
+                    className="flex-1 flex items-center justify-center gap-2 glass-card hover:bg-white/10 text-white/60 hover:text-white px-5 py-3 rounded-xl transition-all duration-300 text-sm font-medium"
                   >
-                    <GithubLogo size={24} weight="fill" />
-                    Ver no GitHub
+                    <GithubLogo size={18} weight="regular" />
+                    GitHub
                   </a>
                   {projetoSelecionado.liveUrl && (
                     <a
                       href={projetoSelecionado.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl transition-all font-semibold"
+                      className="flex-1 flex items-center justify-center gap-2 bg-teal-400/10 hover:bg-teal-400/20 text-teal-300/70 hover:text-teal-300 border border-teal-400/15 px-5 py-3 rounded-xl transition-all duration-300 text-sm font-medium"
                     >
-                      <Globe size={24} weight="fill" />
-                      Ver Demo
+                      <Globe size={18} weight="regular" />
+                      Demo
                     </a>
                   )}
                 </div>
@@ -309,32 +309,40 @@ const Projetos = ({ idioma }: ProjetosProps) => {
                   <div className="mt-8 relative">
                     <button
                       onClick={imagemAnterior}
-                      className="absolute left-4 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg transition-all"
+                      className="absolute left-3 top-1/2 -translate-y-1/2 z-10 bg-black/60 hover:bg-black/80 p-2 rounded-full transition-all"
                     >
-                      <CaretLeft size={24} weight="bold" className="text-blue-900" />
+                      <CaretLeft
+                        size={20}
+                        weight="bold"
+                        className="text-white/70"
+                      />
                     </button>
                     <Image
                       src={projetoSelecionado.imagens[imagemAtual]}
-                      alt={`${projetoSelecionado.nome} - Imagem ${imagemAtual + 1}`}
+                      alt={`${projetoSelecionado.nome} - ${imagemAtual + 1}`}
                       width={800}
                       height={450}
-                      className="w-full h-auto rounded-2xl shadow-xl"
+                      className="w-full h-auto rounded-xl"
                     />
                     <button
                       onClick={proximaImagem}
-                      className="absolute right-4 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg transition-all"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 z-10 bg-black/60 hover:bg-black/80 p-2 rounded-full transition-all"
                     >
-                      <CaretRight size={24} weight="bold" className="text-blue-900" />
+                      <CaretRight
+                        size={20}
+                        weight="bold"
+                        className="text-white/70"
+                      />
                     </button>
-                    <div className="flex justify-center gap-2 mt-4">
+                    <div className="flex justify-center gap-1.5 mt-4">
                       {projetoSelecionado.imagens.map((_, i) => (
                         <button
                           key={i}
                           onClick={() => setImagemAtual(i)}
-                          className={`w-3 h-3 rounded-full transition-all ${
+                          className={`h-1.5 rounded-full transition-all duration-300 ${
                             i === imagemAtual
-                              ? 'bg-blue-600 w-8'
-                              : 'bg-gray-300 hover:bg-gray-400'
+                              ? 'bg-teal-400/70 w-6'
+                              : 'bg-white/20 w-1.5 hover:bg-white/30'
                           }`}
                         />
                       ))}
