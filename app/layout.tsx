@@ -5,8 +5,8 @@ import { Inter } from 'next/font/google';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Hugo Garcia — Desenvolvedor Full Stack',
-  description: 'Portfólio de Hugo Garcia, Desenvolvedor Full Stack com experiência em React, Node.js, Java e Spring Boot',
+  title: 'Hugo Garcia — Desenvolvedor Full Stack | React, Node.js, TypeScript',
+  description: 'Portfólio de Hugo Garcia — Desenvolvedor Full Stack com experiência em React, Next.js, Node.js, TypeScript, Java e AI Agents. Graduado em Ciência da Computação, atuando no Grupo Energisa.',
 };
 
 export default function RootLayout({
