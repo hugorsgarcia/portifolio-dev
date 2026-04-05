@@ -47,7 +47,7 @@ const Projetos = ({ idioma }: ProjetosProps) => {
       descricaoEn:
         'Web application for viewing popular movies and series consuming the TMDB API. Implemented listing with infinite scroll, title search, detail pages with trailers, genre navigation and responsive layout. System optimized with Next.js Image and complete error handling.',
       githubUrl: 'https://github.com/hugorsgarcia/tmdb-movies-api',
-      liveUrl: 'https://tmdb-movies-api.vercel.app',
+      liveUrl: 'https://tmdb-cine-sync.vercel.app/',
       imagens: [
         'https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg',
         'https://images.pexels.com/photos/436413/pexels-photo-436413.jpeg',
