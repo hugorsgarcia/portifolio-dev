@@ -85,7 +85,7 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Bacharelado em Ciência da Computação',
           instituicao: 'Universidade Estácio de Sá',
-          periodo: 'Janeiro 2024 — Dezembro 2025',
+          periodo: 'Janeiro 2024 — Dezembro 2025 (Completo)',
           descricao:
             'Formação completa em Ciência da Computação com foco em desenvolvimento de software, estruturas de dados, ' +
             'algoritmos, engenharia de software e banco de dados.',
@@ -93,7 +93,7 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Técnico em Desenvolvimento de Sistemas',
           instituicao: 'SENAI-MG',
-          periodo: 'Setembro 2024 — Março 2026',
+          periodo: 'Setembro 2024 — Março 2026 (Completo)',
           descricao:
             'Formação técnica focada em desenvolvimento web, programação funcional, banco de dados e metodologias ' +
             'de desenvolvimento de software.',
@@ -101,7 +101,7 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Bacharelado em Engenharia da Computação',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'Janeiro 2022 — Dezembro 2023 (Troca de Faculdade)',
+          periodo: 'Janeiro 2022 — Dezembro 2023 (Incompleto - Troca de Faculdade)',
           descricao:
             'Formação superior em Engenharia da Computação com ênfase em algoritmos e estruturas de dados, ' +
             'análise e complexidade de algoritmos, programação orientada a objetos.',
@@ -109,7 +109,7 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Bacharelado em Engenharia de Controle e Automação',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'Janeiro 2016 — Dezembro 2021 (Reopção de Curso)',
+          periodo: 'Janeiro 2016 — Dezembro 2021 (Incompleto - Reopção de Curso)',
           descricao:
             'Formação superior em Engenharia de Controle e Automação com ênfase em sistemas de controle, ' +
             'automação industrial, sistemas embarcados e robótica.',
@@ -117,7 +117,7 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Técnico em Mecatrônica',
           instituicao: 'SENAI-MG',
-          periodo: 'Agosto 2012 — Dezembro 2013',
+          periodo: 'Agosto 2012 — Dezembro 2013 (Completo)',
           descricao:
             'Formação técnica em Mecatrônica com ênfase em automação, eletrônica e manutenção industrial.',
         },
