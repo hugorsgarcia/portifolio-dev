@@ -43,7 +43,7 @@ const Projetos = ({ idioma }: ProjetosProps) => {
     {
       nome: 'TMDB Movies API',
       icon: '🎬',
-      tags: ['Next.js', 'TypeScript', 'TMDB API'],
+      tags: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'Microservices', 'WebSocket'],
       descricao:
         'Aplicação web para visualização de filmes e séries populares consumindo a API do TMDB. Implementei listagem com infinite scroll, busca por título, páginas de detalhes com trailers, navegação por gêneros e layout responsivo. Sistema otimizado com Next.js Image e tratamento de erros completo.',
       descricaoEn:
@@ -58,7 +58,7 @@ const Projetos = ({ idioma }: ProjetosProps) => {
     {
       nome: 'Game Boy Emulator',
       icon: '🎮',
-      tags: ['Java', 'CPU Emulation', 'PPU'],
+      tags: ['Java', 'OOP', 'Java Swing', 'Design Patterns', 'Gradle'],
       descricao:
         'Emulador do Game Boy clássico (DMG) desenvolvido em Java como TCC. Implementei CPU Sharp LR35902 (baseado no Z80), PPU com precisão ciclo-a-ciclo, APU para áudio, MMU e suporte a cartuchos MBC. Sistema com timing preciso e compatibilidade com test ROMs oficiais.',
       descricaoEn:
@@ -73,7 +73,7 @@ const Projetos = ({ idioma }: ProjetosProps) => {
     {
       nome: 'Sistema de Academia',
       icon: '💪',
-      tags: ['Node.js', 'MySQL', 'Knex.js', 'JWT'],
+      tags: ['Node.js', 'Express.js', 'TypeScript', 'MySQL', 'REST API', 'Redis'],
       descricao:
         'Backend completo para gerenciamento de academias com Node.js e MySQL. Implementei autenticação JWT com roles, gestão de alunos e treinos, sistema de check-in com QR Code, pagamentos integrados (Stripe, Mercado Pago), IA para geração de treinos personalizados e dashboard com métricas em tempo real.',
       descricaoEn:
@@ -88,7 +88,7 @@ const Projetos = ({ idioma }: ProjetosProps) => {
       nome: 'TrueAudio',
       icon: '',
       iconImage: '/trueaudio-icon.png',
-      tags: ['Chrome Extension', 'JavaScript', 'YouTube API'],
+      tags: ['JavaScript', 'Chrome Extension', 'Manifest V3', 'Browser APIs'],
       descricao:
         'Extensão para Chrome que força o YouTube a reproduzir vídeos no idioma de áudio de sua preferência, eliminando o áudio dublado por IA automaticamente. Utiliza hooks na API interna do player do YouTube, detecção inteligente da faixa original, monitoramento anti-override e armazenamento persistente de preferências. Publicada na Chrome Web Store.',
       descricaoEn:
@@ -103,7 +103,7 @@ const Projetos = ({ idioma }: ProjetosProps) => {
     {
       nome: 'Rango - Sistema de Gestão de Pedidos',
       icon: '🍔',
-      tags: ['React', 'TypeScript', 'Node.js'],
+      tags: ['React', 'TypeScript', 'Express.js', 'Supabase', 'WebSocket', 'OpenAI'],
       descricao:
         'Sistema de gestão de pedidos projetado para otimizar o atendimento em restaurantes e lanchonetes. A plataforma oferece controle de cardápio, registro de pedidos e acompanhamento em tempo real para melhorar a eficiência operacional.',
       descricaoEn:
@@ -118,7 +118,7 @@ const Projetos = ({ idioma }: ProjetosProps) => {
     {
       nome: 'Cuida Plus',
       icon: '🏥',
-      tags: ['React', 'TypeScript', 'Tailwind CSS'],
+      tags: ['React', 'TypeScript', 'Tailwind CSS', 'React Router', 'Vite'],
       descricao:
         'Sistema de saúde desenvolvido com React e TypeScript. Plataforma moderna com interface responsiva usando Tailwind CSS, focada em oferecer soluções de gestão para área da saúde. Deploy realizado na Vercel com configuração otimizada para produção.',
       descricaoEn:
@@ -134,7 +134,7 @@ const Projetos = ({ idioma }: ProjetosProps) => {
       nome: 'Dieta.AI',
       icon: '',
       iconImage: '/dieta-ai-icon.png',
-      tags: ['React Native', 'Expo', 'Node.js', 'Fastify', 'Google Gemini AI'],
+      tags: ['React Native', 'TypeScript', 'Expo', 'Supabase', 'Generative AI'],
       descricao:
         'Meu primeiro app mobile — aplicação fullstack que usa IA para gerar planos de dieta personalizados. O usuário insere dados físicos e objetivos, e o backend consulta o Google Gemini 2.0 para calcular calorias, macronutrientes e montar um cardápio completo. Gerenciamento de estado com Zustand, navegação com Expo Router e API robusta com Fastify.',
       descricaoEn:

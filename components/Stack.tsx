@@ -4,7 +4,6 @@ import { useState } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
   faNode,
-  faJava,
   faHtml5,
   faCss3,
   faJs,
@@ -89,20 +88,11 @@ const Stack = ({ idioma }: StackProps) => {
         filtro: true,
       },
       { nome: 'ASP.NET Core', icon: Cpu, cor: '#512BD4', tipo: 'phosphor' },
-      { nome: 'Java', icon: faJava, cor: '#ED8B00', tipo: 'fontawesome' },
-      {
-        nome: 'Spring Boot',
-        icon: 'https://img.icons8.com/color/480/spring-logo.png',
-        cor: '#6DB33F',
-        tipo: 'image',
-        filtro: false,
-      },
       { nome: 'PostgreSQL', icon: Database, cor: '#4169E1', tipo: 'phosphor' },
       { nome: 'MySQL', icon: Database, cor: '#4479A1', tipo: 'phosphor' },
       { nome: 'OracleSQL', icon: Database, cor: '#F80000', tipo: 'phosphor' },
       { nome: 'MongoDB', icon: Database, cor: '#47A248', tipo: 'phosphor' },
       { nome: 'Redis', icon: Database, cor: '#DC382D', tipo: 'phosphor' },
-      { nome: 'RabbitMQ', icon: Lightning, cor: '#FF6600', tipo: 'phosphor' },
       { nome: 'Prisma', icon: Database, cor: '#2D3748', tipo: 'phosphor' },
     ],
     devops: [
@@ -119,7 +109,6 @@ const Stack = ({ idioma }: StackProps) => {
       { nome: 'Claude Code', icon: Brain, cor: '#D97706', tipo: 'phosphor' },
       { nome: 'Gemini CLI', icon: Brain, cor: '#4285F4', tipo: 'phosphor' },
       { nome: 'MCP', icon: Lightning, cor: '#34D399', tipo: 'phosphor' },
-      { nome: 'Sub-Agents', icon: Robot, cor: '#F472B6', tipo: 'phosphor' },
     ],
   };
 
