@@ -19,6 +19,7 @@ interface Projeto {
   githubUrl: string;
   liveUrl?: string;
   imagens: string[];
+  verMaisLabel?: { pt: string; en: string };
 }
 
 const Projetos = ({ idioma }: ProjetosProps) => {
@@ -63,9 +64,10 @@ const Projetos = ({ idioma }: ProjetosProps) => {
       descricaoEn:
         'Classic Game Boy (DMG) emulator developed in Java as final project. Implemented Sharp LR35902 CPU (Z80-based), PPU with cycle-accurate precision, APU for audio, MMU and MBC cartridge support. System with precise timing and compatibility with official test ROMs.',
       githubUrl: 'https://github.com/hugorsgarcia/gbemulator',
+      verMaisLabel: { pt: 'Saber Mais', en: 'Learn More' },
       imagens: [
-        'https://images.pexels.com/photos/371924/pexels-photo-371924.jpeg',
-        'https://images.pexels.com/photos/442576/pexels-photo-442576.jpeg',
+        'https://images.pexels.com/photos/19658253/pexels-photo-19658253.jpeg',
+        'https://images.pexels.com/photos/35494269/pexels-photo-35494269.jpeg',
       ],
     },
     {
@@ -250,7 +252,7 @@ const Projetos = ({ idioma }: ProjetosProps) => {
                       onClick={() => abrirModal(projeto)}
                       className="flex-1 flex items-center justify-center gap-1.5 glass-card hover:bg-white/10 text-white/50 hover:text-white/80 px-3 py-2 rounded-xl transition-all duration-300 text-xs font-medium"
                     >
-                      {textos[idioma].verMais}
+                      {projeto.verMaisLabel ? projeto.verMaisLabel[idioma] : textos[idioma].verMais}
                     </button>
                   )}
                 </div>
