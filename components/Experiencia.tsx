@@ -134,8 +134,8 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
           instituicao: 'Grupo Energisa',
           periodo: 'January 2026 — Present',
           descricao:
-            'Corporate project deliveries: HR Borderô Integration (TOTVS RM (ERP) – SICPG – XTPG). ' +
-            'Automatic Borderô Generation Project - SICPG (PowerBuilder). ' +
+            'Corporate project deliveries: HR bordereaux Integration (TOTVS RM (ERP) – SICPG – XTPG). ' +
+            'Automatic Bordereaux Generation Project - SICPG (PowerBuilder). ' +
             'Hybrid work in Cataguases, Minas Gerais, Brazil.',
           atual: true,
         },
@@ -184,13 +184,13 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Bachelor of Computer Science',
           instituicao: 'Universidade Estácio de Sá',
-          periodo: 'January 2024 — December 2025',
+          periodo: 'January 2024 — December 2025 (Complete)',
           descricao:
             'Complete Computer Science degree focused on software development, data structures, algorithms, ' +
             'software engineering and databases.',
         },
         {
-          titulo: 'Technical Degree in Systems Development',
+          titulo: 'Technical Degree in Systems Development (Complete)',
           instituicao: 'SENAI-MG',
           periodo: 'September 2024 — March 2026',
           descricao:
@@ -200,7 +200,7 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Bachelor of Computer Engineering',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'January 2022 — December 2023 (College Transfer)',
+          periodo: 'January 2022 — December 2023 (Incomplete - College Transfer)',
           descricao:
             'Higher education in Computer Engineering with emphasis on algorithms and data structures, ' +
             'algorithm analysis and complexity, object-oriented programming.',
@@ -208,7 +208,7 @@ const Experiencia = ({ idioma }: ExperienciaProps) => {
         {
           titulo: 'Bachelor of Control and Automation Engineering',
           instituicao: 'CEFET-MG Campus Leopoldina',
-          periodo: 'January 2016 — December 2021 (Course Change)',
+          periodo: 'January 2016 — December 2021 (Incomplete - Course Change)',
           descricao:
             'Higher education in Control and Automation Engineering with emphasis on control systems, ' +
             'industrial automation, embedded systems and robotics.',
