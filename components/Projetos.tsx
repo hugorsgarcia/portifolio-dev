@@ -128,6 +128,21 @@ const Projetos = ({ idioma }: ProjetosProps) => {
         'https://images.pexels.com/photos/4386431/pexels-photo-4386431.jpeg',
       ],
     },
+    {
+      nome: 'Dieta.AI',
+      icon: '',
+      iconImage: '/dieta-ai-icon.png',
+      tags: ['React Native', 'Expo', 'Node.js', 'Fastify', 'Google Gemini AI'],
+      descricao:
+        'Meu primeiro app mobile — aplicação fullstack que usa IA para gerar planos de dieta personalizados. O usuário insere dados físicos e objetivos, e o backend consulta o Google Gemini 2.0 para calcular calorias, macronutrientes e montar um cardápio completo. Gerenciamento de estado com Zustand, navegação com Expo Router e API robusta com Fastify.',
+      descricaoEn:
+        'My first mobile app — a fullstack application that uses AI to generate personalized diet plans. The user inputs physical data and goals, and the backend consults Google Gemini 2.0 to calculate calories, macronutrients and build a complete meal plan. State management with Zustand, navigation with Expo Router and robust API with Fastify.',
+      githubUrl: 'https://github.com/hugorsgarcia/android-diet-app',
+      imagens: [
+        'https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg',
+        'https://images.pexels.com/photos/4397840/pexels-photo-4397840.jpeg',
+      ],
+    },
   ];
 
   const proximaImagem = () => {
