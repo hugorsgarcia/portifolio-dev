@@ -237,24 +237,12 @@ const Projetos = ({ idioma }: ProjetosProps) => {
                     <GithubLogo size={14} weight="regular" />
                     GitHub
                   </a>
-                  {projeto.liveUrl ? (
-                    <a
-                      href={projeto.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex-1 flex items-center justify-center gap-1.5 bg-teal-400/10 hover:bg-teal-400/20 text-teal-300/70 hover:text-teal-300 border border-teal-400/15 px-3 py-2 rounded-xl transition-all duration-300 text-xs font-medium"
-                    >
-                      <Globe size={14} weight="regular" />
-                      Demo
-                    </a>
-                  ) : (
-                    <button
-                      onClick={() => abrirModal(projeto)}
-                      className="flex-1 flex items-center justify-center gap-1.5 glass-card hover:bg-white/10 text-white/50 hover:text-white/80 px-3 py-2 rounded-xl transition-all duration-300 text-xs font-medium"
-                    >
-                      {projeto.verMaisLabel ? projeto.verMaisLabel[idioma] : textos[idioma].verMais}
-                    </button>
-                  )}
+                  <button
+                    onClick={() => abrirModal(projeto)}
+                    className="flex-1 flex items-center justify-center gap-1.5 glass-card hover:bg-white/10 text-white/50 hover:text-white/80 px-3 py-2 rounded-xl transition-all duration-300 text-xs font-medium"
+                  >
+                    {projeto.verMaisLabel ? projeto.verMaisLabel[idioma] : textos[idioma].verMais}
+                  </button>
                 </div>
               </div>
             </motion.div>
