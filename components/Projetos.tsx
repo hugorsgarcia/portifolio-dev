@@ -12,6 +12,7 @@ interface ProjetosProps {
 interface Projeto {
   nome: string;
   icon: string;
+  iconImage?: string;
   tags: string[];
   descricao: string;
   descricaoEn: string;
@@ -82,14 +83,16 @@ const Projetos = ({ idioma }: ProjetosProps) => {
       ],
     },
     {
-      nome: 'API de Gerenciamento de Pedidos',
-      icon: '📦',
-      tags: ['Node.js', 'Fastify', 'MySQL', 'Knex.js'],
+      nome: 'TrueAudio',
+      icon: '',
+      iconImage: '/trueaudio-icon.png',
+      tags: ['Chrome Extension', 'JavaScript', 'YouTube API'],
       descricao:
-        'API REST para gerenciamento de pedidos com Node.js e Fastify. Sistema completo com gestão de produtos, clientes, marcas e pedidos. Implementei controle automático de estoque, cálculo de totais, transações seguras, validação com JSON Schema e documentação interativa com Swagger.',
+        'Extensão para Chrome que força o YouTube a reproduzir vídeos no idioma de áudio de sua preferência, eliminando o áudio dublado por IA automaticamente. Utiliza hooks na API interna do player do YouTube, detecção inteligente da faixa original, monitoramento anti-override e armazenamento persistente de preferências. Publicada na Chrome Web Store.',
       descricaoEn:
-        'REST API for order management with Node.js and Fastify. Complete system with product, customer, brand and order management. Implemented automatic stock control, total calculation, secure transactions, JSON Schema validation and interactive Swagger documentation.',
-      githubUrl: 'https://github.com/hugorsgarcia/API_de_pedidos',
+        'Chrome extension that forces YouTube to play videos in your preferred audio language, automatically eliminating AI-dubbed audio. Uses hooks into YouTube\'s internal player API, smart original track detection, anti-override monitoring and persistent preference storage. Published on the Chrome Web Store.',
+      githubUrl: 'https://github.com/hugorsgarcia/TrueAudio',
+      liveUrl: 'https://chromewebstore.google.com/detail/trueaudio-youtube-audio-l/bcnghhkaekjmlpognnjphgchfjbmhnab',
       imagens: [
         'https://images.pexels.com/photos/4464482/pexels-photo-4464482.jpeg',
         'https://images.pexels.com/photos/3044538/pexels-photo-3044538.jpeg',
@@ -178,9 +181,19 @@ const Projetos = ({ idioma }: ProjetosProps) => {
             >
               {/* Icon header */}
               <div className="h-32 flex items-center justify-center bg-white/[0.02]">
-                <span className="text-6xl group-hover:scale-110 transition-transform duration-300">
-                  {projeto.icon}
-                </span>
+                {projeto.iconImage ? (
+                  <Image
+                    src={projeto.iconImage}
+                    alt={projeto.nome}
+                    width={72}
+                    height={72}
+                    className="group-hover:scale-110 transition-transform duration-300 rounded-2xl"
+                  />
+                ) : (
+                  <span className="text-6xl group-hover:scale-110 transition-transform duration-300">
+                    {projeto.icon}
+                  </span>
+                )}
               </div>
 
               <div className="p-5">
